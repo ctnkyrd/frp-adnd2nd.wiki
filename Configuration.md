@@ -14,3 +14,4 @@
 * HTTP Requests: JQuery-AJAX
 
 ***
+* Operating System: Windows/Linux

@@ -1,1 +1,1 @@
-Welcome to the frp-adnd2nd wiki!
+![](https://www.tribality.com/wp-content/uploads/2015/11/despair.jpg)

@@ -1,3 +1,4 @@
+### Basic Configuration
 * Backend: Node.js
 * Database: MongoDB 4.0.2 _Document Store_
 * Authentication/Authorization: Passport.js
